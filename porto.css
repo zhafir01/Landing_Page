@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: #5b9bd5;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+.isi {
+    width: 700px;
+    margin: 20px auto;
+}
+
+.isi h2 {
+    color: #2c5f8a;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.kotak {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+.kotak p {
+    margin: 6px 0;
+}
+
+.footer {
+    background-color: #5b9bd5;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.kotak-keahlian {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.keahlian-item {
+    text-align: center;
+}
+
+.keahlian-item img {
+    width: 80px;
+    height: 80px;
+}
+
+.keahlian-item p {
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.projek {
+    margin-top: 20px;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
